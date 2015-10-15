@@ -7,3 +7,5 @@
 |D2. |Δημιουργία License Agreement                                             ||||||||X|X|X|X|
 |D3. |Ανάπτυξη API, για προγραμματιστική πρόσβαση στο TRACEOIL database        |X|X|X|X|X|X|X|X|X|X|X|
 |D4. |Δημοσιότητα σε μέσα κοινωνικής δικτύωσης                                 ||||||||X|X|X|X|    
+
+<img src="https://github.com/ellak-monades-aristeias/TRACEOIL/blob/master/docs/GanttChart.png">
